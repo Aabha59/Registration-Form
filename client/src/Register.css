@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+
+.form-r{
+    margin-top: 50px;
+    margin-left: 500px;
+    margin-right: 500px;
+    background-color: rgb(112, 159, 195);
+}
+#form{
+    align-items: center;
+    margin-left: 20px;
+    margin-right: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+button{
+   margin-bottom: 30px;
+   margin-top: 10px;
+   margin-left: 20px;
+   background-color: white;
+   font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+   padding: 5px;
+   border-radius: 20px;
+}
+
+.heading{
+    padding-top: 20px;
+    margin-bottom: 30px;
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
